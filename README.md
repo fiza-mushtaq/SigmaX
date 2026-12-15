@@ -6,7 +6,13 @@ My learning journey through the Apna College SigmaX course.
 - C++ basics
 - Data Structures and Algorithms
 - Web development 
-- Projects
+- Projects and Assignments
 
-# Programs
-Currently learning C++ and practicing programming fundamentals.
+# Learning Progress
+- C++: Completed
+- DSA: Course completed; code uploads ongoing
+- Web Development: In progress
+- Projects: Ongoing
+
+# Currently learning
+Web development and practising DSA problems in C++.
