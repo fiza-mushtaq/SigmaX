@@ -1,0 +1,18 @@
+#navbar{
+    height:50px;
+    width:900px;
+    background-color:pink;
+    border:3px solid lightseagreen;
+    border-radius:8px;
+    display:flex;
+    align-items:center;
+}
+.option{
+    height:40px;
+    width:80px;
+    font-size:24px;
+    display:flex; 
+    align-items:center;
+    justify-content:center;
+
+}
