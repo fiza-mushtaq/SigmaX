@@ -1,7 +1,7 @@
 #container{
-    height:400px;
-    width:600px;
-    margin:20px 0 0 10px;
+    height:100 vh;
+    margin: 0;
+    padding: 0;
     display:grid;
     grid-template-rows:repeat(12,1fr);
     grid-template-columns:repeat(12,1fr);
@@ -32,4 +32,32 @@
 }
 #footer{
     grid-column:1/span 12;
+}
+
+@media(max-width:720px){
+    #header {
+        grid-column: 1 / span 12;
+    }
+    #navigation {
+        grid-column: 1 / span 12;
+        grid-row: 2;
+    }
+    #sidebar {
+        grid-column: 1 / span 3;
+        grid-row: 3 / span 9;
+        word-break: break-all;
+    }
+    #main {
+        grid-column: 4 / span 9;
+        grid-row: 3 / span 9;
+    }
+    #ads {
+        grid-column: 1 / span 3;
+        grid-row: 12;
+        word-break: break-all;
+    }
+    #footer {
+        grid-column: 4 / span 9;
+        grid-row: 12;
+    }
 }
